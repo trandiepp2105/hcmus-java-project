@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HotelListActivity">
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header Bar -->
+        <include
+            android:id="@+id/header_bar"
+            layout="@layout/component_header_bar" />
+
+        <!-- Filter Bar -->
+        <include
+            android:id="@+id/filter_bar"
+            layout="@layout/component_filter_bar" />
+
+        <!-- Scrollable Content with Rounded Top Overlay -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="-24dp"
+                android:paddingTop="24dp"
+                android:clipToPadding="false"
+                android:background="@drawable/rounded_top_background"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Hotel List -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_hotels"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:clipToPadding="false"
+                        android:paddingTop="@dimen/spacing_small"
+                        android:paddingBottom="@dimen/spacing_normal"
+                        tools:itemCount="3"
+                        tools:listitem="@layout/item_hotel_card" />
+
+                </LinearLayout>
+
+            </androidx.core.widget.NestedScrollView>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Dim Overlay (appears when search filter is shown) -->
+    <View
+        android:id="@+id/dim_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Search Filter Overlay -->
+    <include
+        android:id="@+id/search_filter_overlay"
+        layout="@layout/bottom_sheet_search_filter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+    <!-- Sort Options Overlay -->
+    <include
+        android:id="@+id/sort_options_overlay"
+        layout="@layout/bottom_sheet_sort_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:visibility="gone" />
+
+    <!-- Filter Options Overlay (2/3 screen from bottom) -->
+    <include
+        android:id="@+id/filter_options_overlay"
+        layout="@layout/bottom_sheet_filter_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:visibility="gone" />
+
+</FrameLayout>

@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Hotello</string>
+    
+    <!-- Hotel Listing Screen -->
+    <string name="properties_count">%d Properties</string>
+    <string name="date_format">%d thg %d %d, %d Đêm, %d Phòng</string>
+    <string name="filter">Bộ lọc</string>
+    <string name="sort">Sắp Xếp</string>
+    
+    <!-- Additional Services -->
+    <string name="breakfast_included">Có bữa sáng</string>
+    <string name="best_rating">4–5 sao giá tốt</string>
+    <string name="free_wifi">Wifi miễn phí</string>
+    <string name="free_parking">Bãi đậu xe</string>
+    <string name="pool">Hồ bơi</string>
+    <string name="gym">Phòng gym</string>
+    <string name="pet_friendly">Cho phép thú cưng</string>
+    <string name="discount_banner">Giá rẻ hơn khi đặt từ 2 đêm. Thay đổi bộ lọc để nhận ngay ưu đãi!</string>
+    
+    <!-- Hotel Card -->
+    <string name="villa">Biệt thự</string>
+    <string name="no_prepayment">Không thanh toán ngay</string>
+    <string name="stay_now_deal">StayNOW Deal! Tiết kiệm %s</string>
+    <string name="xu_points">%d Xu</string>
+    <string name="total_price">Tổng giá %s\nbao gồm thuế và phí</string>
+    <string name="rooms_available">Chỉ còn %d phòng có giá này!</string>
+    <string name="rooms_available_warning">Chỉ còn %d phòng có giá này!</string>
+    <string name="payment_at_hotel">Thanh Toán Tại Khách Sạn (Đặt không cần Thẻ Tín Dụng)</string>
+    <string name="reviews_count">(%d đánh giá)</string>
+    
+    <!-- Amenities -->
+    <string name="outdoor_activities">Các tiện nghi ngoài trời</string>
+    <string name="terrace_balcony">Sân thượng/Sân hiên</string>
+    
+    <!-- Location Tags -->
+    <string name="breakfast_tag">Bàn Đồ</string>
+    <string name="saved_tag">Đã lưu</string>
+    
+    <!-- Common -->
+    <string name="back">Quay lại</string>
+    <string name="settings">Cài đặt</string>
+    <string name="bookmark">Lưu khách sạn</string>
+    <string name="vnd_currency">VND</string>
+    <string name="selected">Đã chọn</string>
+    <string name="location">Địa điểm</string>
+    <string name="close">Close</string>
+    <string name="calendar">Calendar</string>
+    <string name="guests">Guests</string>
+    
+    <!-- Price Display Options -->
+    <string name="price_display_title">Hiển thị giá</string>
+    <string name="price_exclude_tax">Chưa bao gồm thuế và phí</string>
+    <string name="price_include_tax">Bao gồm thuế và phí</string>
+    <string name="exclude_tax_fee">Giá chưa bao gồm thuế và phí</string>
+    <string name="include_tax_fee">Giá bao gồm thuế và phí</string>
+    
+    <!-- Login/SignUp Screen -->
+    <string name="sign_in">Đăng Nhập</string>
+    <string name="sign_up">Đăng Ký</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="forget_password">Quên mật khẩu?</string>
+    <string name="new_user">Người dùng mới?</string>
+    <string name="or_login_with">Hoặc đăng nhập với</string>
+    <string name="login_with_google">Đăng nhập bằng Google</string>
+    <string name="login_with_number">Đăng nhập bằng số điện thoại</string>
+</resources>

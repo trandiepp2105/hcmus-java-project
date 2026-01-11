@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <!-- Left: Icon + Badge -->
+        <FrameLayout
+            android:layout_width="56dp"
+            android:layout_height="56dp">
+
+            <!-- Background Icon -->
+            <ImageView
+                android:id="@+id/iv_coupon_icon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:src="@android:drawable/ic_menu_info_details"
+                android:tint="#007AFF"
+                android:contentDescription="Coupon icon" />
+
+            <!-- OFF Badge -->
+            <TextView
+                android:layout_width="24dp"
+                android:layout_height="14dp"
+                android:layout_gravity="top|start"
+                android:text="OFF"
+                android:textSize="8sp"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:background="#FF0000"
+                android:gravity="center"
+                android:layout_marginStart="2dp"
+                android:layout_marginTop="2dp" />
+        </FrameLayout>
+
+        <!-- Middle: Coupon Info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+
+            <!-- "Rewards for You" label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rewards for You"
+                android:textSize="10sp"
+                android:textColor="#007AFF"
+                android:textStyle="bold" />
+
+            <!-- Coupon Title -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="4dp">
+
+                <TextView
+                    android:id="@+id/tv_coupon_title"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Giảm đến 300k nơi địa"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#000" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@android:drawable/ic_menu_info_details"
+                    android:tint="#999"
+                    android:contentDescription="Info" />
+            </LinearLayout>
+
+            <!-- Coupon Description -->
+            <TextView
+                android:id="@+id/tv_coupon_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Giảm 2% đặt từ 2,5 triệu. Giảm 3% đặt từ 3.5 triệu"
+                android:textSize="11sp"
+                android:textColor="#666"
+                android:layout_marginTop="4dp" />
+
+            <!-- Coupon Code -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tv_coupon_code"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="KSYESVN"
+                    android:textSize="12sp"
+                    android:textColor="#555"
+                    android:textStyle="bold"
+                    android:padding="6dp"
+                    android:background="@drawable/bg_filter_pill" />
+
+                <Button
+                    android:id="@+id/btn_apply_coupon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="Áp dụng"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#007AFF"
+                    android:textColor="@android:color/white"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,78 @@
+# ========================================
+# Hotello Project - Global .gitignore
+# ========================================
+
+# Environment variables
+
+# ========================================
+# Backend - Spring Boot / Maven
+# ========================================
+
+# Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+**/target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Spring Boot
+backend/HELP.md
+backend/.DS_Store
+
+# IDE - IntelliJ IDEA
+backend/.idea/
+backend/*.iml
+backend/*.ipr
+backend/*.iws
+backend/out/
+.idea/
+*.iml
+
+# IDE - Eclipse
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/bin/
+
+# IDE - VS Code
+backend/.vscode/
+.vscode/
+
+# Logs
+backend/logs/
+backend/*.log
+*.log
+
+# ========================================
+# Frontend - React (extranet-portal)
+# ========================================
+
+# Dependencies
+extranet-portal/node_modules/
+extranet-portal/.pnp/
+extranet-portal/.pnp.js
+
+# ========================================
+# Docker
+# ========================================
+
+# Docker volumes data (persisted locally)
+
+
+# ========================================
+# Nginx
+# ========================================
+
+# Nginx logs (if running locally)
+nginx/logs/*.log
+nginx/logs/
+
+# SSL certificates (NEVER commit private keys!)
+nginx/ssl/*.key
+nginx/ssl/*.crt
+nginx/ssl/*.pem
+!nginx/ssl/README.md

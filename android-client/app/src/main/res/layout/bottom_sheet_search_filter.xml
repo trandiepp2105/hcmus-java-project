@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Header Section (Blue Background) -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary_blue"
+        android:padding="@dimen/spacing_normal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="Điều chỉnh"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_size_xl"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btn_close_search"
+            android:layout_width="@dimen/icon_normal"
+            android:layout_height="@dimen/icon_normal"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/close"
+            android:src="@drawable/left"
+            android:rotation="180" />
+    </RelativeLayout>
+
+    <!-- Content Section (White Background) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/white">
+
+        <!-- Destination Item -->
+        <include
+            android:id="@+id/search_item_destination"
+            layout="@layout/component_search_item" />
+
+        <!-- Dates Item -->
+        <include
+            android:id="@+id/search_item_dates"
+            layout="@layout/component_search_item" />
+
+        <!-- Guests & Rooms Item -->
+        <include
+            android:id="@+id/search_item_guests"
+            layout="@layout/component_search_item" />
+
+    </LinearLayout>
+
+    <!-- Button Wrapper Section (White Background) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:padding="@dimen/spacing_normal">
+
+        <!-- Search Button -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_orange_rounded"
+            android:backgroundTint="@null"
+            android:paddingTop="@dimen/spacing_normal"
+            android:paddingBottom="@dimen/spacing_normal"
+            android:text="Tìm kiếm"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_size_normal"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

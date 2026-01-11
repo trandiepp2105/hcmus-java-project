@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Room Image Container -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="180dp">
+
+                <ImageView
+                    android:id="@+id/iv_room_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Room image" />
+
+                <!-- Sold Out Overlay -->
+                <View
+                    android:id="@+id/overlay_sold_out"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#80000000"
+                    android:visibility="gone" />
+
+                <!-- Sold Out Text -->
+                <TextView
+                    android:id="@+id/tv_sold_out"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Hết phòng loại này"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#fff"
+                    android:background="#CC000000"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:visibility="gone" />
+            </FrameLayout>
+
+            <!-- Room Content -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Room Name -->
+                <TextView
+                    android:id="@+id/tv_room_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Phòng Deluxe Giường Đôi"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#000" />
+
+                <!-- Room Size -->
+                <TextView
+                    android:id="@+id/tv_room_size"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="25 m²"
+                    android:textSize="12sp"
+                    android:textColor="#777"
+                    android:layout_marginTop="4dp" />
+
+                <!-- Amenities Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                    <!-- Bed Info -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginEnd="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🛏"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tv_bed_info"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1 Giường đôi"
+                            android:textSize="11sp"
+                            android:textColor="#555"
+                            android:layout_marginStart="4dp" />
+                    </LinearLayout>
+
+                    <!-- Guest Capacity -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="👥"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:id="@+id/tv_guest_capacity"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2 khách"
+                            android:textSize="11sp"
+                            android:textColor="#555"
+                            android:layout_marginStart="4dp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Features Tags -->
+                <TextView
+                    android:id="@+id/tv_features"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Miễn phí hủy • Miễn phí bữa sáng"
+                    android:textSize="11sp"
+                    android:textColor="#007AFF"
+                    android:layout_marginTop="8dp" />
+
+                <!-- Divider -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#E0E0E0"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Bottom Row: Price + Book Button Column -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <!-- Price Column -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <!-- Deal Badge -->
+                        <TextView
+                            android:id="@+id/tv_deal_badge"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="🏷 StayNOW Deal! Tiết kiệm 15%"
+                            android:textSize="11sp"
+                            android:textColor="#4CAF50"
+                            android:textStyle="bold"
+                            android:visibility="gone"
+                            android:layout_marginBottom="4dp" />
+
+                        <!-- Discounted Price Row -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:id="@+id/tv_room_price"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="147.460"
+                                android:textSize="18sp"
+                                android:textStyle="bold"
+                                android:textColor="#FF5722" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text=" VND"
+                                android:textSize="12sp"
+                                android:textColor="#FF5722"
+                                android:layout_marginStart="2dp" />
+
+                            <!-- Original/Base Price (strikethrough, grey) -->
+                            <TextView
+                                android:id="@+id/tv_original_price"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="164.502 VND"
+                                android:textSize="11sp"
+                                android:textColor="#999"
+                                android:layout_marginStart="8dp"
+                                android:visibility="gone" />
+                        </LinearLayout>
+
+                        <!-- Tax Info -->
+                        <TextView
+                            android:id="@+id/tv_tax_info"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tổng giá 170.316 VND"
+                            android:textSize="10sp"
+                            android:textColor="#777"
+                            android:layout_marginTop="2dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="bao gồm thuế và phí"
+                            android:textSize="10sp"
+                            android:textColor="#999" />
+                    </LinearLayout>
+
+                    <!-- Right Column: Warning + Book Button -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal">
+
+                        <!-- Room Count Warning (red) - above button -->
+                        <TextView
+                            android:id="@+id/tv_room_count_warning"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Chỉ còn 4 phòng"
+                            android:textSize="11sp"
+                            android:textColor="#D32F2F"
+                            android:textStyle="bold"
+                            android:visibility="gone"
+                            android:layout_marginBottom="4dp" />
+
+                        <!-- Book Button -->
+                        <TextView
+                            android:id="@+id/btn_book_room"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Đặt phòng"
+                            android:textSize="14sp"
+                            android:textColor="#fff"
+                            android:textStyle="bold"
+                            android:background="@drawable/rounded_button_blue"
+                            android:paddingStart="24dp"
+                            android:paddingEnd="24dp"
+                            android:paddingTop="10dp"
+                            android:paddingBottom="10dp"
+                            android:clickable="true"
+                            android:focusable="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

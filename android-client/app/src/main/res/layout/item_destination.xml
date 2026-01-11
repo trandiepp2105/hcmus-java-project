@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="12dp"
+    android:background="?attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/destination_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/tag_background"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp"
+        android:text="Vùng"
+        android:textColor="#00BCD4"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/destination_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@id/destination_tag"
+        android:text="Đà Nẵng"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/destination_sub_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/destination_name"
+        android:layout_alignStart="@+id/destination_name"
+        android:text="Thành phố Đà Nẵng, Việt Nam"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/destination_stay_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/destination_tag"
+        android:layout_alignEnd="@+id/destination_tag"
+        android:layout_marginTop="4dp"
+        android:text="2124 chỗ ở"
+        android:textSize="12sp" />
+
+</RelativeLayout>
